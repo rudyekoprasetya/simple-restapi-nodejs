@@ -20,5 +20,5 @@ npm install
 5. untuk menjalakan lakukan perintah
 
 ```javascript
-npm start
+npm run start
 ```
